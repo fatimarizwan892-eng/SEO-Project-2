@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Contact Zay Shop | Get in Touch for Support & Queries</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta
+      name="description"
+      content="Get in touch with Zay Shop for product inquiries, orders, or customer support. Our team is ready to assist you with fast, reliable service."
+    />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="assets/img/favicon.ico"
+    />
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/templatemo.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+
+    <link rel="canonical" href="https://zayshop.com/contact.html" />
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+      integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
+      crossorigin=""
+    />
+
+    <style>
+      .accordion-button {
+        background-color: #f8f9fa;
+        color: #2e7d32;
+        font-weight: 500;
+      }
+
+      .accordion-button:not(.collapsed) {
+        background-color: #2e7d32;
+        color: #fff;
+      }
+
+      .accordion-body {
+        background-color: #ffffff;
+        color: #555;
+      }
+
+      .accordion-item {
+        border: none;
+        border-bottom: 1px solid #e0e0e0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="navbar navbar-expand-lg navbar-light shadow">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a
+          class="navbar-brand text-success logo h1 align-self-center"
+          href="index.html"
+          >Zay</a
+        >
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#templatemo_main_nav"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="align-self-center collapse navbar-collapse flex-fill d-lg-flex justify-content-lg-between"
+          id="templatemo_main_nav"
+        >
+          <nav class="flex-fill" aria-label="Main Navigation">
+            <ul
+              class="nav navbar-nav d-flex justify-content-between mx-lg-auto"
+            >
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="navbar align-self-center d-flex">
+            <a
+              class="nav-icon d-none d-lg-inline"
+              href="#"
+              data-bs-toggle="modal"
+              data-bs-target="#templatemo_search"
+            >
+              <i class="fa fa-fw fa-search text-dark mr-2"></i>
+            </a>
+            <a class="nav-icon position-relative text-decoration-none" href="#">
+              <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
+              <span
+                class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark"
+                >7</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container-fluid bg-light py-5 bg-">
+        <div class="col-md-6 m-auto text-center">
+          <h2 class="h1">Contact Zay Shop – We’re Here to Help You</h2>
+          <p>
+            Get in touch with <strong>Zay Shop</strong> for premium shoes,
+            watches, and accessories. Our team is ready to assist with orders
+            and inquiries.
+          </p>
+          <img
+            src="assets/img/contact-connect.png"
+            alt="Green minimalist eye icon representing Zay Shop's vision for premium fashion and lifestyle"
+            style="height: 200px"
+          />
+        </div>
+      </section>
+
+      <section class="container my-4">
+        <h2 class="h4 text-center">Zay Shop Main Office Location</h2>
+        <p class="text-center text-muted">
+          Visit our store location or contact us online for quick support.
+        </p>
+      </section>
+
+      <div id="mapid" style="width: 100%; height: 300px"></div>
+
+      <section class="container py-5">
+        <div class="row py-5">
+          <form class="col-md-9 m-auto" method="post" role="form">
+            <div class="row">
+              <div class="form-group col-md-6 mb-3">
+                <label for="name"> Full Name</label>
+                <input
+                  type="text"
+                  class="form-control mt-1"
+                  id="name"
+                  name="Full name"
+                  placeholder=" Enter your Full Name"
+                  required
+                />
+              </div>
+              <div class="form-group col-md-6 mb-3">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  class="form-control mt-1"
+                  id="email"
+                  name="email"
+                  placeholder="Email Address"
+                  required
+                />
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                class="form-control mt-1"
+                id="subject"
+                name="subject"
+                placeholder="Subject"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="message">Message</label>
+              <textarea
+                class="form-control mt-1"
+                id="message"
+                name="message"
+                placeholder="How can we help?"
+                rows="8"
+                required
+              ></textarea>
+            </div>
+            <div class="row">
+              <div class="col text-end mt-2">
+                <button type="submit" class="btn btn-success btn-lg px-3">
+                  Send Message to Zay Shop
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <section class="container my-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-success">
+          Frequently Asked Questions – Zay Shop
+        </h2>
+        <p class="text-muted">
+          Find quick answers to common questions about Zay Shop
+        </p>
+      </div>
+
+      <div class="accordion shadow rounded" id="zayFaq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq1"
+            >
+              How can I contact Zay Shop?
+            </button>
+          </h2>
+          <div
+            id="faq1"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#zayFaq"
+          >
+            <div class="accordion-body">
+              You can contact Zay Shop through our contact form, by phone, or
+              via email. Our customer support team usually responds within 24
+              hours.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq2"
+            >
+              What products does Zay Shop offer?
+            </button>
+          </h2>
+          <div
+            id="faq2"
+            class="accordion-collapse collapse"
+            data-bs-parent="#zayFaq"
+          >
+            <div class="accordion-body">
+              Zay Shop offers premium quality shoes, watches, and fashion
+              accessories for men and women at affordable prices.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq3"
+            >
+              How long does it take to get a response?
+            </button>
+          </h2>
+          <div
+            id="faq3"
+            class="accordion-collapse collapse"
+            data-bs-parent="#zayFaq"
+          >
+            <div class="accordion-body">
+              We typically respond to all inquiries within 24 business hours.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq4"
+            >
+              Do you offer nationwide delivery?
+            </button>
+          </h2>
+          <div
+            id="faq4"
+            class="accordion-collapse collapse"
+            data-bs-parent="#zayFaq"
+          >
+            <div class="accordion-body">
+              Yes, Zay Shop provides nationwide delivery. Delivery timelines may
+              vary based on location.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq5"
+            >
+              Can I visit your physical store?
+            </button>
+          </h2>
+          <div
+            id="faq5"
+            class="accordion-collapse collapse"
+            data-bs-parent="#zayFaq"
+          >
+            <div class="accordion-body">
+              Yes, you are welcome to visit our main office. Please check the
+              map section above for directions.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container my-4">
+      <a href="https://wa.me/92XXXXXXXXX" class="btn btn-success w-100">
+        💬 Chat with us on WhatsApp
+      </a>
+    </div>
+
+  <footer class="bg-dark" id="tempaltemo_footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 pt-5">
+            <h2 class="h2 text-success border-bottom pb-3 border-light logo">
+              Zay Shop
+            </h2>
+            <ul class="list-unstyled text-light footer-link-list">
+              <li>
+                <i class="fas fa-map-marker-alt fa-fw"></i>
+                <p>
+                  Zay Shop is an online fashion store offering premium quality
+                  shoes, watches, and accessories for men and women at
+                  affordable prices.
+                </p>
+              </li>
+              <li>
+                <i class="fa fa-phone fa-fw"></i>
+                <a
+                  class="text-decoration-none text-light"
+                  href="tel:010-020-0340"
+                  >010-020-0340</a
+                >
+              </li>
+              <li>
+                <i class="fa fa-envelope fa-fw"></i>
+                <a
+                  class="text-decoration-none text-light"
+                  href="mailto:zayshop@gmail.com"
+                  >zayshop@gmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 pt-5">
+            <h2 class="h2 text-light border-bottom pb-3 border-light">
+              Products
+            </h2>
+            <ul class="list-unstyled text-light footer-link-list">
+            
+              </li>
+              <li>
+                <a class="text-decoration-none" href="shop-single.html"
+                  >Sport & Gym Wear</a
+                >
+              </li>
+              <li>
+                <a class="text-decoration-none" href="shop-single.html"
+                  >Luxury Collection</a
+                >
+              </li>
+              <li>
+                <a class="text-decoration-none" href="shop-single.html"
+                  >Lifestyle Accessories</a
+                >
+              </li>
+              <li>
+                <a class="text-decoration-none" href="shop-single.html"
+                  >New Arrivals</a
+                >
+              </li>
+             
+            </ul>
+          </div>
+
+          <div class="col-md-4 pt-5">
+            <h2 class="h2 text-light border-bottom pb-3 border-light">
+              Further Info
+            </h2>
+            <ul class="list-unstyled text-light footer-link-list">
+              <li>
+                <a class="text-decoration-none" href="index.html">Home</a>
+              </li>
+              <li>
+                <a class="text-decoration-none" href="about.html">About Us</a>
+              </li>
+              <li>
+                <a class="text-decoration-none" href="contact.html"
+                  >Shop Locations</a
+                >
+              </li>
+              
+                <a class="text-decoration-none" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row text-light mb-4">
+          <div class="col-12 mb-3">
+            <div class="w-100 my-3 border-top border-light"></div>
+          </div>
+          <div class="col-auto me-auto">
+            <ul class="list-inline text-left footer-icons">
+              <li
+                class="list-inline-item border border-light rounded-circle text-center"
+              >
+                <a
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  href="http://facebook.com/"
+                  ><i class="fab fa-facebook-f fa-lg fa-fw"></i
+                ></a>
+              </li>
+              <li
+                class="list-inline-item border border-light rounded-circle text-center"
+              >
+                <a
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  href="https://www.instagram.com/"
+                  ><i class="fab fa-instagram fa-lg fa-fw"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-auto">
+            <label class="sr-only" for="subscribeEmail">Email address</label>
+            <div class="input-group mb-2">
+              <input
+                type="text"
+                class="form-control bg-dark border-light text-light"
+                id="subscribeEmail"
+                placeholder="Email address"
+              />
+              <div class="input-group-text btn-success text-light">
+                Subscribe
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script>
+      var mymap = L.map("mapid").setView([-23.013104, -43.394365], 13);
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png").addTo(
+        mymap
+      );
+      L.marker([-23.013104, -43.394365])
+        .addTo(mymap)
+        .bindPopup("<b>Zay Shop</b><br />Main Office")
+        .openPopup();
+    </script>
+  </body>
+</html>
